@@ -1,0 +1,17 @@
+{
+  "id": "N204_V4_C09",
+  "source_template": "N204",
+  "split": "train",
+  "before": "samples/N204_V4_C09_before",
+  "after": "samples/N204_V4_C09_after",
+  "target_ring": "R02",
+  "arrangement": "alternating",
+  "from_repeat_count": 4,
+  "to_repeat_count": 6,
+  "primitives_per_repeat": 3,
+  "non_target_changed_pixels": 0,
+  "editable_mask": "editable_region.png",
+  "newly_exposed_mask": "newly_exposed.png",
+  "newly_covered_mask": "newly_covered.png",
+  "calibration_trials": 1
+}
