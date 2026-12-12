@@ -94,39 +94,49 @@
       "B"
     ],
     "primitive_ids": [
-      "N202_B_V5_P1"
+      "N202_V1_C03_R03_N202_B_V5_P1_AF"
     ],
     "repeat_count": 18,
     "primitive_count_per_period": 1,
     "instance_count": 18,
     "per_primitive_count": {
-      "N202_B_V5_P1": 18
+      "N202_V1_C03_R03_N202_B_V5_P1_AF": 18
     },
     "angular_period_deg": 20.0,
     "angular_slot_step_deg": 20.0,
-    "member_spacing": "proportional to primitive angular support",
+    "member_spacing": "original angular phase multiplied by source_group_count / target_group_count",
     "angular_offset_deg": -73,
     "anchor_radius": 203.73522095023665,
     "radial_depth": 129.18475196832847,
     "unit_composition": [
       {
-        "primitive_id": "N202_B_V5_P1",
+        "primitive_id": "N202_V1_C03_R03_N202_B_V5_P1_AF",
         "source_primitive_id": "B",
         "member_index": 0,
         "phase_within_period_deg": 0.0,
-        "uniform_scale": 0.35984610576136067,
-        "radial_scale": 0.35984610576136067,
-        "tangential_scale": 0.35984610576136067,
+        "uniform_scale": 1.0,
+        "radial_scale": 1.0,
+        "tangential_scale": 1.0,
         "radial_depth": 129.18475196832847,
         "same_size_across_all_copies": true,
-        "same_size_before_after": true
+        "same_size_before_after": false,
+        "source_asset_id": "N202_B_V5_P1",
+        "slot_id": "S1",
+        "asset_rotation_offset_deg": 0.0,
+        "angular_asset_scale": 0.7777777777777778
       }
     ],
     "background_not_counted": true,
     "relation_status": "known synthetic construction; minimality not assumed beyond member sequence",
     "z_order": 2,
-    "measured_inner_radius": 139.0863037109375,
-    "measured_outer_radius": 268.1678466796875,
+    "total_instances": 18,
+    "distinct_asset_count": 1,
+    "member_multiplicity": {
+      "N202_V1_C03_R03_N202_B_V5_P1_AF": 1
+    },
+    "edit_shape_policy": "angular_adaptation_then_rigid_repeat",
+    "measured_inner_radius": 139.4632568359375,
+    "measured_outer_radius": 267.94403076171875,
     "annulus_mask": "rings/R03_annulus.png",
     "foreground_mask": "rings/R03_foreground.png",
     "background_pixels_inside_annulus_are_not_instances": true

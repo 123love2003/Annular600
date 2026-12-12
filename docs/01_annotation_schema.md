@@ -1,6 +1,6 @@
-# 标注规范 v1.0
+# 标注规范 v2.0.0
 
-本规范描述 Annular600 当前文件中实际保存的字段。文件名、字段名中遗留的 `500pairs` 表示早期程序版本，不能据此把当前发布统计成 500 对；总数以 `pairs.json`、`manifest.json` 为准。
+本规范描述 Annular700 当前文件中实际保存的字段。文件名、字段名中遗留的 `500pairs` 表示早期程序版本，不能据此把当前发布统计成 500 对；当前为 700 对；总数以 `pairs.json`、`manifest.json` 为准。
 
 ## 1. 花心、外围环、背景
 
@@ -14,12 +14,11 @@
 
 ```text
 dataset/
-  manifest.json                  # 1,200 张图像索引
-  pairs.json                     # 600 对索引
+  manifest.json                  # 1,400 张图像索引
+  pairs.json                     # 700 对索引
   splits.json                    # train/val/test 图像 ID
-  asset_catalog.json             # 1,740 个外围图元派生资产
+  asset_catalog.json             # 原资产索引；另有 extension_asset_catalog.json 和派生资产 provenance
   assets/<asset_id>/              # RGBA、Alpha、路径、表面参数；花心也在此
-  templates/<family_id>/          # 对应参考或新绘设计板
   samples/<pair_id>_before|after/
     image.png                    # RGB 1024 × 1024
     program.json                 # 确定性绘制程序
@@ -58,8 +57,8 @@ dataset/
 | 字段 | 含义 |
 | --- | --- |
 | `id` | R01 等，从内向外 |
-| `arrangement_type` | `rotation`：单成员；`alternating`：AB / ABC |
-| `sequence` / `primitive_ids` | 组内成员类型及具体资产 ID |
+| `arrangement_type` | `rotation`：单成员；`alternating`：AB / ABC / AAB |
+| `sequence` / `primitive_ids` | 完整槽位序列 / 不同资产索引，二者长度可能不同 |
 | `repeat_count` | 重复组数 n |
 | `primitive_count_per_period` | 每组独立成员数 m |
 | `instance_count` | 本环实例总数 n×m |
@@ -72,7 +71,7 @@ dataset/
 | `radial_depth` | 设计环带厚度，不等同于实测边界差 |
 | `measured_inner_radius` / `measured_outer_radius` | 完整图元 Alpha>0.5 的支持点到中心的最小 / 最大距离，仅在 rings.json 中 |
 
-**AB / ABC 成员间并不总是等角间隔。** 实际位置以 `unit_composition.phase_within_period_deg` 与各实例的 `angle_deg` / `affine` 为准。组间重复仍是等角旋转。
+**AB / ABC / AAB 成员间并不总是等角间隔。** 最终像素放置一律以各实例 `affine` 为准。v2 目标派生资产已经烘焙了源相位和径向位置，`angle_deg` 是对此资产的附加旋转量；不能再重复施加保存的源相位。`unit_composition.phase_within_period_deg` 描述槽位之间的相对关系。组间重复仍是等角旋转。
 
 实测环带是图元的完整支持范围，不是“图元占满的区域”；环内空隙仍为背景。`Rxx_foreground.png` 保留遮挡前所有图元的支持域，不是最终可见层分割。几何环带边界由 Alpha>0.5 测量，而 foreground 支持域采用 Alpha>0，边缘抗锯齿处可能有小差异。
 
@@ -99,4 +98,14 @@ dataset/
 
 ## 7. 最小周期与GT边界
 
-当前 GT 保证“保存的组合及排布可以重建样本”，不保证它是原始真实纹样唯一的语义分解，也不保证不能进一步缩小周期。`relation_status` 已保留这个限制。AB / ABC 的组内关系是合成构造定义，后续若人工判定可拆分或重新组合，应另存修订版本，不覆盖本发布。
+当前 GT 保证“保存的组合及排布可以重建样本”，不保证它是原始真实纹样唯一的语义分解，也不保证不能进一步缩小周期。`relation_status` 已保留这个限制。AB / ABC / AAB 的组内关系是合成构造定义，后续若人工判定可拆分或重新组合，应另存修订版本，不覆盖本发布。
+
+## 8. v2 角向适配与重复槽位
+
+目标环编辑采用 count_and_shape：每类完整 RGBA 围绕公共中心按 n/n′ 缩放角向坐标、保持径向坐标，再保存为新的透明资产。之后同类副本只做相同尺度的刚性旋转。`same_size_before_after=false`，但 `same_size_across_all_copies=true`；非目标环保持原资产。`calibration` 保留来源布局拟合记录，当前派生资产几何由 `affine` 和资产 provenance 决定。
+
+AAB 每周期有三个独立槽位，两个 A 引用同一素材；n 组即 2n 个 A 与 n 个 B。必须遍历 `unit_composition`，不可遍历去重后的 `primitive_ids` 来生成成员。`member_index` 区分两个 A，实例和掩码均独立。
+
+每个样本额外提供 `minimum_units/Rxx/rgba.png`、`alpha.png`、`unit.json`，为第0组全部槽位按实际图层合成的透明组合。它是候选构造周期，不证明不可约。源参考位置保存为 `source_canvas_bbox`。
+
+数量编辑的 source/reference 等路径如仅为出处标识，不参与重放。`program.instances.asset`、派生资产 provenance 中 `source_asset` 使用可移植相对路径。

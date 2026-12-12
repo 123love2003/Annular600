@@ -1,13 +1,20 @@
-# 下载与分享
+# 完整下载与分享
 
-仓库：https://github.com/123love2003/Annular600
+入口保持为 https://github.com/123love2003/Annular600 。当前修正版下载页是 https://github.com/123love2003/Annular600/releases/tag/v2.0.0 。仓库名称保留历史兼容，数据名称为 Annular700。
 
-完整包：https://github.com/123love2003/Annular600/releases/tag/v1.0.0
+完整下载四个包，缺一不能获得完整 700 对：
 
-下载三个ZIP并解压到同一目录；它们是内容分包，不是需要拼接的二进制分卷。base是公共资产，train是400对训练数据，val-test是100对验证和100对测试。仅下载base不能浏览全部图像。
+1. `Annular700-base.zip`：资产、索引、文档、工具、完整离线 Demo。
+2. `Annular700-train-a.zip`：前 250 对训练样本与 GT。
+3. `Annular700-train-b.zip`：后 250 对训练样本与 GT。
+4. `Annular700-val-test.zip`：100 对验证与 100 对测试。
 
-使用 tools/download_dataset.py 可自动下载、SHA-256校验与安全解压。离线页面 demo/index.html 不需要原服务器。SHA256SUMS.txt用于压缩包；files.sha256用于解压文件。
+四包解压到同一空目录，不在旧 Annular600 目录上覆盖解压。可以使用仓库的下载工具自动核对 SHA256 并解压：
 
-GitHub仓库只保留说明、可运行工具和15对精简示例。完整图像与掩码通过Release分发。每个Release资产小于2GiB，依据[GitHub官方说明](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)。不要将几GB数据直接提交到Git历史。
+```bash
+python tools/download_dataset.py --output Annular700_data
+```
 
-本地完整交付目录：F盘的“1明显环状纹样”。服务器原始数据保留不动。公开资料未包括个人审核留言或本地与服务器绝对路径。
+Release 的 `SHA256SUMS.txt` 校验整个压缩包，解压目录的 `files.sha256` 校验文件。压缩包中所有样本是普通文件，不依赖作者服务器上的软链接、绝对路径或旧 600 包。仅下载 GitHub 的 Source code ZIP 不包含全量数据。
+
+在线 Demo 是 20 对；本地完整 Demo 是 700 对。v1.0.0 作为历史版本保留，不是当前修正版。分享仓库入口或明确 v2.0.0 下载链接即可，接收者不需要访问作者电脑或服务器磁盘。

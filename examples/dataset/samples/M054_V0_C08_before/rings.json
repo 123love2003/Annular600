@@ -166,7 +166,7 @@
         "tangential_scale": 0.37974388004391463,
         "radial_depth": 136.32805293576536,
         "same_size_across_all_copies": true,
-        "same_size_before_after": true
+        "same_size_before_after": false
       },
       {
         "primitive_id": "M054_C_V5_P0",
@@ -178,7 +178,7 @@
         "tangential_scale": 0.2717229303770532,
         "radial_depth": 97.54853200536209,
         "same_size_across_all_copies": true,
-        "same_size_before_after": true
+        "same_size_before_after": false
       }
     ],
     "background_not_counted": true,

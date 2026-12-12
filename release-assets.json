@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Annular700-base.zip",
+    "bytes": 373725438,
+    "sha256": "6a6154a388fc9af60f8ee5bb6be5ffefda2345ad8e412a99341e330ec52347a1"
+  },
+  {
+    "name": "Annular700-train-a.zip",
+    "bytes": 961951474,
+    "sha256": "4b92a2791d75f93be5ecd05ddc2e20d7e8d206012e9c633dbfb65a07693eb650"
+  },
+  {
+    "name": "Annular700-train-b.zip",
+    "bytes": 1109680087,
+    "sha256": "8b2f5ed20c985d197feca0d7952c35ac12cbcf781a1d7256eb12860f5a78d7d5"
+  },
+  {
+    "name": "Annular700-val-test.zip",
+    "bytes": 775181606,
+    "sha256": "9156ff7b5ccdbaf2b3c3326055f26037136417fc3f232ec2a25ac199e9e3814e"
+  }
+]

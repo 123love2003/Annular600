@@ -119,7 +119,7 @@
         "tangential_scale": 0.42792127501413524,
         "radial_depth": 152.33997390503214,
         "same_size_across_all_copies": true,
-        "same_size_before_after": true
+        "same_size_before_after": false
       }
     ],
     "background_not_counted": true,

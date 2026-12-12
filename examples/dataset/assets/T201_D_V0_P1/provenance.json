@@ -1,0 +1,39 @@
+{
+  "id": "N201_D_V0_P1",
+  "source_template": "N201",
+  "source_primitive": "D",
+  "source_annotation_revision": null,
+  "shape_variant": "V0",
+  "deformation": {
+    "id": "V0",
+    "name": "reference",
+    "radial": 1.0,
+    "tangent": 1.0,
+    "bulge": 0.0,
+    "taper": 0.0,
+    "bend": 0.0
+  },
+  "palette": {
+    "id": "P1",
+    "hue": -0.045,
+    "saturation": 0.73,
+    "value": 0.98
+  },
+  "surface": {
+    "style": "soft_gradient",
+    "seed": 58029210
+  },
+  "mid": [
+    184.5,
+    145.5
+  ],
+  "span": [
+    359,
+    281
+  ],
+  "source_radial_extent": 408.05195052539887,
+  "path": "assets/N201_D_V0_P1",
+  "single_connected_closed_support": true,
+  "all_paint_layers_follow_same_deformation": true,
+  "synthetic_derivative": true
+}

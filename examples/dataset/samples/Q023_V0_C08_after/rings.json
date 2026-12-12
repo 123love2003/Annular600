@@ -139,53 +139,68 @@
       "C"
     ],
     "primitive_ids": [
-      "Q023_A_V4_P0",
-      "Q023_C_V5_P0"
+      "Q023_V0_C08_R04_Q023_A_V4_P0_AF",
+      "Q023_V0_C08_R04_Q023_C_V5_P0_AF"
     ],
     "repeat_count": 8,
     "primitive_count_per_period": 2,
     "instance_count": 16,
     "per_primitive_count": {
-      "Q023_A_V4_P0": 8,
-      "Q023_C_V5_P0": 8
+      "Q023_V0_C08_R04_Q023_A_V4_P0_AF": 8,
+      "Q023_V0_C08_R04_Q023_C_V5_P0_AF": 8
     },
     "angular_period_deg": 45.0,
     "angular_slot_step_deg": 22.5,
-    "member_spacing": "proportional to primitive angular support",
+    "member_spacing": "original angular phase multiplied by source_group_count / target_group_count",
     "angular_offset_deg": -78,
     "anchor_radius": 275.5588583857128,
     "radial_depth": 102.42662276110373,
     "unit_composition": [
       {
-        "primitive_id": "Q023_A_V4_P0",
+        "primitive_id": "Q023_V0_C08_R04_Q023_A_V4_P0_AF",
         "source_primitive_id": "A",
         "member_index": 0,
         "phase_within_period_deg": 0.0,
-        "uniform_scale": 0.21178437037070322,
-        "radial_scale": 0.21178437037070322,
-        "tangential_scale": 0.21178437037070322,
+        "uniform_scale": 1.0,
+        "radial_scale": 1.0,
+        "tangential_scale": 1.0,
         "radial_depth": 56.334642518607055,
         "same_size_across_all_copies": true,
-        "same_size_before_after": true
+        "same_size_before_after": false,
+        "source_asset_id": "Q023_A_V4_P0",
+        "slot_id": "S1",
+        "asset_rotation_offset_deg": 0.0,
+        "angular_asset_scale": 1.25
       },
       {
-        "primitive_id": "Q023_C_V5_P0",
+        "primitive_id": "Q023_V0_C08_R04_Q023_C_V5_P0_AF",
         "source_primitive_id": "C",
         "member_index": 1,
         "phase_within_period_deg": 22.5,
-        "uniform_scale": 0.38506249158309674,
-        "radial_scale": 0.38506249158309674,
-        "tangential_scale": 0.38506249158309674,
+        "uniform_scale": 1.0,
+        "radial_scale": 1.0,
+        "tangential_scale": 1.0,
         "radial_depth": 102.42662276110373,
         "same_size_across_all_copies": true,
-        "same_size_before_after": true
+        "same_size_before_after": false,
+        "source_asset_id": "Q023_C_V5_P0",
+        "slot_id": "S2",
+        "asset_rotation_offset_deg": 0.0,
+        "angular_asset_scale": 1.25
       }
     ],
     "background_not_counted": true,
     "relation_status": "known synthetic construction; minimality not assumed beyond member sequence",
     "z_order": 3,
-    "measured_inner_radius": 228.39659118652344,
-    "measured_outer_radius": 326.2207946777344,
+    "total_instances": 16,
+    "distinct_asset_count": 2,
+    "member_multiplicity": {
+      "Q023_V0_C08_R04_Q023_A_V4_P0_AF": 1,
+      "Q023_V0_C08_R04_Q023_C_V5_P0_AF": 1
+    },
+    "edit_shape_policy": "angular_adaptation_then_rigid_repeat",
+    "measured_inner_radius": 228.21481323242188,
+    "measured_outer_radius": 326.5470886230469,
     "annulus_mask": "rings/R04_annulus.png",
     "foreground_mask": "rings/R04_foreground.png",
     "background_pixels_inside_annulus_are_not_instances": true

@@ -1,0 +1,244 @@
+[
+  {
+    "id": "R01",
+    "arrangement_type": "rotation",
+    "sequence": [
+      "D"
+    ],
+    "primitive_ids": [
+      "T202_D_V0_P1"
+    ],
+    "repeat_count": 12,
+    "primitive_count_per_period": 1,
+    "instance_count": 12,
+    "per_primitive_count": {
+      "T202_D_V0_P1": 12
+    },
+    "angular_period_deg": 30.0,
+    "angular_slot_step_deg": 30.0,
+    "member_spacing": "proportional to primitive angular support",
+    "angular_offset_deg": -83,
+    "anchor_radius": 50.23395428321814,
+    "radial_depth": 35.435669241482906,
+    "unit_composition": [
+      {
+        "primitive_id": "T202_D_V0_P1",
+        "source_primitive_id": "D",
+        "member_index": 0,
+        "phase_within_period_deg": 0.0,
+        "uniform_scale": 0.09898231631699135,
+        "radial_scale": 0.09898231631699135,
+        "tangential_scale": 0.09898231631699135,
+        "radial_depth": 35.435669241482906,
+        "same_size_across_all_copies": true,
+        "same_size_before_after": true,
+        "slot_id": "S1"
+      }
+    ],
+    "background_not_counted": true,
+    "relation_status": "known synthetic construction; minimality not assumed beyond member sequence",
+    "z_order": 0,
+    "distinct_asset_count": 1,
+    "member_multiplicity": {
+      "T202_D_V0_P1": 1
+    },
+    "cyclic_sequence_class": "A",
+    "measured_inner_radius": 33.241539001464844,
+    "measured_outer_radius": 69.35416412353516,
+    "annulus_mask": "rings/R01_annulus.png",
+    "foreground_mask": "rings/R01_foreground.png",
+    "background_pixels_inside_annulus_are_not_instances": true
+  },
+  {
+    "id": "R02",
+    "arrangement_type": "rotation",
+    "sequence": [
+      "A"
+    ],
+    "primitive_ids": [
+      "T202_A_V4_P1"
+    ],
+    "repeat_count": 16,
+    "primitive_count_per_period": 1,
+    "instance_count": 16,
+    "per_primitive_count": {
+      "T202_A_V4_P1": 16
+    },
+    "angular_period_deg": 22.5,
+    "angular_slot_step_deg": 22.5,
+    "member_spacing": "proportional to primitive angular support",
+    "angular_offset_deg": -78,
+    "anchor_radius": 94.75069596590605,
+    "radial_depth": 54.448270185688514,
+    "unit_composition": [
+      {
+        "primitive_id": "T202_A_V4_P1",
+        "source_primitive_id": "A",
+        "member_index": 0,
+        "phase_within_period_deg": 0.0,
+        "uniform_scale": 0.1516664907679346,
+        "radial_scale": 0.1516664907679346,
+        "tangential_scale": 0.1516664907679346,
+        "radial_depth": 54.44827018568852,
+        "same_size_across_all_copies": true,
+        "same_size_before_after": true,
+        "slot_id": "S1"
+      }
+    ],
+    "background_not_counted": true,
+    "relation_status": "known synthetic construction; minimality not assumed beyond member sequence",
+    "z_order": 1,
+    "distinct_asset_count": 1,
+    "member_multiplicity": {
+      "T202_A_V4_P1": 1
+    },
+    "cyclic_sequence_class": "A",
+    "measured_inner_radius": 67.95587158203125,
+    "measured_outer_radius": 121.59769439697266,
+    "annulus_mask": "rings/R02_annulus.png",
+    "foreground_mask": "rings/R02_foreground.png",
+    "background_pixels_inside_annulus_are_not_instances": true
+  },
+  {
+    "id": "R03",
+    "arrangement_type": "alternating",
+    "sequence": [
+      "C",
+      "C",
+      "D"
+    ],
+    "primitive_ids": [
+      "T202_V1_C03_R03_T202_C_V1_P1_AF",
+      "T202_V1_C03_R03_T202_D_V2_P1_AF"
+    ],
+    "repeat_count": 5,
+    "primitive_count_per_period": 3,
+    "instance_count": 15,
+    "per_primitive_count": {
+      "T202_V1_C03_R03_T202_C_V1_P1_AF": 10,
+      "T202_V1_C03_R03_T202_D_V2_P1_AF": 5
+    },
+    "angular_period_deg": 72.0,
+    "angular_slot_step_deg": 24.0,
+    "member_spacing": "original angular phase multiplied by source_group_count / target_group_count",
+    "angular_offset_deg": -73,
+    "anchor_radius": 158.55856287502922,
+    "radial_depth": 74.47422211701435,
+    "unit_composition": [
+      {
+        "primitive_id": "T202_V1_C03_R03_T202_C_V1_P1_AF",
+        "source_primitive_id": "C",
+        "member_index": 0,
+        "phase_within_period_deg": 0.0,
+        "uniform_scale": 1.0,
+        "radial_scale": 1.0,
+        "tangential_scale": 1.0,
+        "radial_depth": 74.47422211701435,
+        "same_size_across_all_copies": true,
+        "same_size_before_after": false,
+        "slot_id": "S1",
+        "source_asset_id": "T202_C_V1_P1",
+        "asset_rotation_offset_deg": 0.0,
+        "angular_asset_scale": 1.4
+      },
+      {
+        "primitive_id": "T202_V1_C03_R03_T202_C_V1_P1_AF",
+        "source_primitive_id": "C",
+        "member_index": 1,
+        "phase_within_period_deg": 24.83004202197077,
+        "uniform_scale": 1.0,
+        "radial_scale": 1.0,
+        "tangential_scale": 1.0,
+        "radial_depth": 74.47422211701435,
+        "same_size_across_all_copies": true,
+        "same_size_before_after": false,
+        "slot_id": "S2",
+        "source_asset_id": "T202_C_V1_P1",
+        "asset_rotation_offset_deg": 24.83004202197077,
+        "angular_asset_scale": 1.4
+      },
+      {
+        "primitive_id": "T202_V1_C03_R03_T202_D_V2_P1_AF",
+        "source_primitive_id": "D",
+        "member_index": 2,
+        "phase_within_period_deg": 47.55331418696967,
+        "uniform_scale": 1.0,
+        "radial_scale": 1.0,
+        "tangential_scale": 1.0,
+        "radial_depth": 74.10681082789586,
+        "same_size_across_all_copies": true,
+        "same_size_before_after": false,
+        "slot_id": "S3",
+        "source_asset_id": "T202_D_V2_P1",
+        "asset_rotation_offset_deg": 0.0,
+        "angular_asset_scale": 1.4
+      }
+    ],
+    "background_not_counted": true,
+    "relation_status": "known synthetic construction; minimality not assumed beyond member sequence",
+    "z_order": 2,
+    "distinct_asset_count": 2,
+    "member_multiplicity": {
+      "T202_V1_C03_R03_T202_C_V1_P1_AF": 2,
+      "T202_V1_C03_R03_T202_D_V2_P1_AF": 1
+    },
+    "cyclic_sequence_class": "AAB",
+    "total_instances": 15,
+    "edit_shape_policy": "angular_adaptation_then_rigid_repeat",
+    "measured_inner_radius": 121.7579574584961,
+    "measured_outer_radius": 197.58541870117188,
+    "annulus_mask": "rings/R03_annulus.png",
+    "foreground_mask": "rings/R03_foreground.png",
+    "background_pixels_inside_annulus_are_not_instances": true
+  },
+  {
+    "id": "R04",
+    "arrangement_type": "rotation",
+    "sequence": [
+      "C"
+    ],
+    "primitive_ids": [
+      "T202_C_V2_P1"
+    ],
+    "repeat_count": 20,
+    "primitive_count_per_period": 1,
+    "instance_count": 20,
+    "per_primitive_count": {
+      "T202_C_V2_P1": 20
+    },
+    "angular_period_deg": 18.0,
+    "angular_slot_step_deg": 18.0,
+    "member_spacing": "proportional to primitive angular support",
+    "angular_offset_deg": -68,
+    "anchor_radius": 336.4509916340661,
+    "radial_depth": 283.09801673186774,
+    "unit_composition": [
+      {
+        "primitive_id": "T202_C_V2_P1",
+        "source_primitive_id": "C",
+        "member_index": 0,
+        "phase_within_period_deg": 0.0,
+        "uniform_scale": 0.7885738627628628,
+        "radial_scale": 0.7885738627628628,
+        "tangential_scale": 0.7885738627628628,
+        "radial_depth": 283.09801673186774,
+        "same_size_across_all_copies": true,
+        "same_size_before_after": true,
+        "slot_id": "S1"
+      }
+    ],
+    "background_not_counted": true,
+    "relation_status": "known synthetic construction; minimality not assumed beyond member sequence",
+    "z_order": 3,
+    "distinct_asset_count": 1,
+    "member_multiplicity": {
+      "T202_C_V2_P1": 1
+    },
+    "cyclic_sequence_class": "A",
+    "measured_inner_radius": 195.25624084472656,
+    "measured_outer_radius": 478.2321472167969,
+    "annulus_mask": "rings/R04_annulus.png",
+    "foreground_mask": "rings/R04_foreground.png",
+    "background_pixels_inside_annulus_are_not_instances": true
+  }
+]

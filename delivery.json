@@ -1,0 +1,10 @@
+{
+  "dataset": "Annular700",
+  "version": "v2.0.0",
+  "pairs": 700,
+  "images": 1400,
+  "edit_policy": "count_and_shape",
+  "repo": "https://github.com/123love2003/Annular600",
+  "portable_relative_paths": true,
+  "raw_user_review_notes_excluded": true
+}

@@ -166,7 +166,7 @@
         "tangential_scale": 0.32545358285946446,
         "radial_depth": 84.61793154346076,
         "same_size_across_all_copies": true,
-        "same_size_before_after": true
+        "same_size_before_after": false
       },
       {
         "primitive_id": "N203_B_V0_P1",
@@ -178,7 +178,7 @@
         "tangential_scale": 0.3546440543519188,
         "radial_depth": 126.96257145798694,
         "same_size_across_all_copies": true,
-        "same_size_before_after": true
+        "same_size_before_after": false
       }
     ],
     "background_not_counted": true,

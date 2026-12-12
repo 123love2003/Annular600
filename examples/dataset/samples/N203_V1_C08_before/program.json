@@ -167,7 +167,7 @@
           "tangential_scale": 0.32545358285946446,
           "radial_depth": 84.61793154346076,
           "same_size_across_all_copies": true,
-          "same_size_before_after": true
+          "same_size_before_after": false
         },
         {
           "primitive_id": "N203_B_V0_P1",
@@ -179,7 +179,7 @@
           "tangential_scale": 0.3546440543519188,
           "radial_depth": 126.96257145798694,
           "same_size_across_all_copies": true,
-          "same_size_before_after": true
+          "same_size_before_after": false
         }
       ],
       "background_not_counted": true,
@@ -2630,10 +2630,23 @@
   },
   "edit": {
     "target_ring": "R04",
-    "arrangement_type": "alternating",
+    "target_rings": [
+      "R04"
+    ],
     "from_repeat_count": 10,
     "to_repeat_count": 8,
-    "current_repeat_count": 10
+    "current_repeat_count": 10,
+    "count_and_shape_edit": true,
+    "source_assets_pixel_identical": false,
+    "angular_scale": 1.25,
+    "radial_scale": 1.0,
+    "policy": "angular_adaptation_then_rigid_repeat",
+    "coupled_edit": false,
+    "coupled_reason": null,
+    "source_pair_id": "N203_V1_C08",
+    "same_derived_asset_all_copies": true,
+    "generated_completion": false,
+    "image_state": "before_angular_adaptation"
   },
   "calibration": {
     "uniform_scale_factor": 1.0,
@@ -2655,5 +2668,17 @@
     "overlap_order": "explicit instance list, later entries in front",
     "surface_follows_primitive": true
   },
-  "source_sector_copies": false
+  "source_sector_copies": false,
+  "source_edit_metadata": {
+    "target_ring": "R04",
+    "arrangement_type": "alternating",
+    "from_repeat_count": 10,
+    "to_repeat_count": 8,
+    "current_repeat_count": 10
+  },
+  "release_metadata": {
+    "version": "v2.0.0",
+    "edit_policy": "count_and_shape",
+    "image_and_geometry_unchanged_by_metadata_correction": true
+  }
 }

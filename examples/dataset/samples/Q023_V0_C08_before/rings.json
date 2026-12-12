@@ -166,7 +166,7 @@
         "tangential_scale": 0.21178437037070322,
         "radial_depth": 56.334642518607055,
         "same_size_across_all_copies": true,
-        "same_size_before_after": true
+        "same_size_before_after": false
       },
       {
         "primitive_id": "Q023_C_V5_P0",
@@ -178,7 +178,7 @@
         "tangential_scale": 0.38506249158309674,
         "radial_depth": 102.42662276110373,
         "same_size_across_all_copies": true,
-        "same_size_before_after": true
+        "same_size_before_after": false
       }
     ],
     "background_not_counted": true,

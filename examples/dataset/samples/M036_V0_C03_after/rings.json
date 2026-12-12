@@ -94,39 +94,49 @@
       "B"
     ],
     "primitive_ids": [
-      "M036_B_V4_P0"
+      "M036_V0_C03_R03_M036_B_V4_P0_AF"
     ],
     "repeat_count": 18,
     "primitive_count_per_period": 1,
     "instance_count": 18,
     "per_primitive_count": {
-      "M036_B_V4_P0": 18
+      "M036_V0_C03_R03_M036_B_V4_P0_AF": 18
     },
     "angular_period_deg": 20.0,
     "angular_slot_step_deg": 20.0,
-    "member_spacing": "proportional to primitive angular support",
+    "member_spacing": "original angular phase multiplied by source_group_count / target_group_count",
     "angular_offset_deg": -82,
     "anchor_radius": 394.20493561880113,
     "radial_depth": 47.15959795360045,
     "unit_composition": [
       {
-        "primitive_id": "M036_B_V4_P0",
+        "primitive_id": "M036_V0_C03_R03_M036_B_V4_P0_AF",
         "source_primitive_id": "B",
         "member_index": 0,
         "phase_within_period_deg": 0.0,
-        "uniform_scale": 0.4812203872816373,
-        "radial_scale": 0.4812203872816373,
-        "tangential_scale": 0.4812203872816373,
+        "uniform_scale": 1.0,
+        "radial_scale": 1.0,
+        "tangential_scale": 1.0,
         "radial_depth": 47.15959795360045,
         "same_size_across_all_copies": true,
-        "same_size_before_after": true
+        "same_size_before_after": false,
+        "source_asset_id": "M036_B_V4_P0",
+        "slot_id": "S1",
+        "asset_rotation_offset_deg": 0.0,
+        "angular_asset_scale": 0.7777777777777778
       }
     ],
     "background_not_counted": true,
     "relation_status": "known synthetic construction; minimality not assumed beyond member sequence",
     "z_order": 2,
+    "total_instances": 18,
+    "distinct_asset_count": 1,
+    "member_multiplicity": {
+      "M036_V0_C03_R03_M036_B_V4_P0_AF": 1
+    },
+    "edit_shape_policy": "angular_adaptation_then_rigid_repeat",
     "measured_inner_radius": 370.39031982421875,
-    "measured_outer_radius": 418.0837097167969,
+    "measured_outer_radius": 418.234375,
     "annulus_mask": "rings/R03_annulus.png",
     "foreground_mask": "rings/R03_foreground.png",
     "background_pixels_inside_annulus_are_not_instances": true

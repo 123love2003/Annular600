@@ -1,0 +1,42 @@
+{
+  "id": "N204_V4_C09_R02_N204_A_V1_P4_AF",
+  "source_asset": "assets/N204_A_V1_P4/rgba.png",
+  "source_asset_sha256": "02bbf838107a85fb5bdc8cb3ae10622ad887e8f68a3b7e59fa31d8420280051a",
+  "rgba_sha256": "6a8edef687d0e63e870a6eb139c05f60649a40d79ba5c0a57b565051d9d02677",
+  "asset_sha256_convention": "png_file_bytes",
+  "origin": [
+    531,
+    442
+  ],
+  "size": [
+    37,
+    41
+  ],
+  "deformation": {
+    "type": "angular_dilation",
+    "center": [
+      512,
+      512
+    ],
+    "anchor_radians": -0.942530400472425,
+    "angular_scale": 0.6666666666666666,
+    "radial_scale": 1.0,
+    "source_reference_affine": [
+      [
+        0.0659068300714747,
+        0.09071296934594365,
+        519.8030991639577
+      ],
+      [
+        -0.09071296934594365,
+        0.0659068300714747,
+        466.0642702567756
+      ]
+    ],
+    "formula": "r_new=r; theta_new=anchor+s*wrap(theta_old-anchor)",
+    "resampling": "bilinear premultiplied RGBA"
+  },
+  "source_sector_copies": false,
+  "generated_completion": false,
+  "all_same_class_instances_share_one_asset": true
+}

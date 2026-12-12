@@ -1,0 +1,39 @@
+{
+  "id": "M036_A_V3_P0",
+  "source_template": "M036",
+  "source_primitive": "A",
+  "source_annotation_revision": null,
+  "shape_variant": "V3",
+  "deformation": {
+    "id": "V3",
+    "name": "swept",
+    "radial": 1.06,
+    "tangent": 1.0,
+    "bulge": 0.07,
+    "taper": -0.1,
+    "bend": 0.18
+  },
+  "palette": {
+    "id": "P0",
+    "hue": 0,
+    "saturation": 0.94,
+    "value": 1.0
+  },
+  "surface": {
+    "style": "flat",
+    "seed": 1519896166
+  },
+  "mid": [
+    184.5,
+    92.5
+  ],
+  "span": [
+    359,
+    175
+  ],
+  "source_radial_extent": 215.07796806490376,
+  "path": "assets/M036_A_V3_P0",
+  "single_connected_closed_support": true,
+  "all_paint_layers_follow_same_deformation": true,
+  "synthetic_derivative": true
+}

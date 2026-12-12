@@ -81,7 +81,7 @@
         "tangential_scale": 0.2168785033871094,
         "radial_depth": 51.833962309519144,
         "same_size_across_all_copies": true,
-        "same_size_before_after": true
+        "same_size_before_after": false
       },
       {
         "primitive_id": "Q036_C_V5_P1",
@@ -93,7 +93,7 @@
         "tangential_scale": 0.26251690204871686,
         "radial_depth": 94.24356783548936,
         "same_size_across_all_copies": true,
-        "same_size_before_after": true
+        "same_size_before_after": false
       },
       {
         "primitive_id": "Q036_D_V0_P1",
@@ -105,7 +105,7 @@
         "tangential_scale": 0.2939480580783432,
         "radial_depth": 57.02592326719858,
         "same_size_across_all_copies": true,
-        "same_size_before_after": true
+        "same_size_before_after": false
       }
     ],
     "background_not_counted": true,

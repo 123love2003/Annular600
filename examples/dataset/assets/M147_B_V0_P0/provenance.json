@@ -1,0 +1,39 @@
+{
+  "id": "M147_B_V0_P0",
+  "source_template": "M147",
+  "source_primitive": "B",
+  "source_annotation_revision": null,
+  "shape_variant": "V0",
+  "deformation": {
+    "id": "V0",
+    "name": "reference",
+    "radial": 1.0,
+    "tangent": 1.0,
+    "bulge": 0.0,
+    "taper": 0.0,
+    "bend": 0.0
+  },
+  "palette": {
+    "id": "P0",
+    "hue": 0,
+    "saturation": 0.94,
+    "value": 1.0
+  },
+  "surface": {
+    "style": "flat",
+    "seed": 3132104488
+  },
+  "mid": [
+    178.0,
+    184.5
+  ],
+  "span": [
+    346,
+    359
+  ],
+  "source_radial_extent": 106.08960092931528,
+  "path": "assets/M147_B_V0_P0",
+  "single_connected_closed_support": true,
+  "all_paint_layers_follow_same_deformation": true,
+  "synthetic_derivative": true
+}

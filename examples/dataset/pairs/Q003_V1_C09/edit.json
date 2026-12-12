@@ -13,5 +13,44 @@
   "editable_mask": "editable_region.png",
   "newly_exposed_mask": "newly_exposed.png",
   "newly_covered_mask": "newly_covered.png",
-  "calibration_trials": 1
+  "calibration_trials": 1,
+  "target_rings": [
+    "R02"
+  ],
+  "edit_type": "count_and_shape",
+  "angular_asset_scale": 0.6666666666666666,
+  "same_size_before_after": false,
+  "same_size_within_each_class": true,
+  "repair_version": "2026-12-13",
+  "source_pair_preserved": true,
+  "definition": {
+    "target_ring": "R02",
+    "target_rings": [
+      "R02"
+    ],
+    "from_repeat_count": 4,
+    "to_repeat_count": 6,
+    "current_repeat_count": 6,
+    "count_and_shape_edit": true,
+    "source_assets_pixel_identical": false,
+    "angular_scale": 0.6666666666666666,
+    "radial_scale": 1.0,
+    "policy": "angular_adaptation_then_rigid_repeat",
+    "coupled_edit": false,
+    "coupled_reason": null,
+    "source_pair_id": "Q003_V1_C09",
+    "same_derived_asset_all_copies": true,
+    "generated_completion": false
+  },
+  "changed_pixels": 99450,
+  "newly_exposed_pixels": 19566,
+  "newly_covered_pixels": 19462,
+  "amodal_newly_exposed_pixels": 18510,
+  "editable_region_pixels": 104234,
+  "min_visible_fraction": 0.7654237288135594,
+  "target_min_visible_fraction": 0.9949962935507783,
+  "image_sha256": "4a14a78c9b9540fee3ffa49bd77d173102ab3aefdb772748db9dc944dcaa55a2",
+  "before_image_sha256": "bacc1ee09cd36307f944360330cbbf08cf3a696e3905c528f665189ee5585778",
+  "source_assets_pixel_identical": false,
+  "metric_protocol": "RGB channel inequality; binary mask >0; saved hard-ID visible_fraction"
 }

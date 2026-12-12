@@ -1,0 +1,39 @@
+{
+  "id": "Q003_B_V5_P1",
+  "source_template": "Q003",
+  "source_primitive": "B",
+  "source_annotation_revision": 40,
+  "shape_variant": "V5",
+  "deformation": {
+    "id": "V5",
+    "name": "tapered",
+    "radial": 1.1,
+    "tangent": 1.0,
+    "bulge": 0.16,
+    "taper": -0.23,
+    "bend": 0.04
+  },
+  "palette": {
+    "id": "P1",
+    "hue": -0.045,
+    "saturation": 0.73,
+    "value": 0.98
+  },
+  "surface": {
+    "style": "soft_gradient",
+    "seed": 879498801
+  },
+  "mid": [
+    88.0,
+    184.5
+  ],
+  "span": [
+    166,
+    359
+  ],
+  "source_radial_extent": 120.22335782671087,
+  "path": "assets/Q003_B_V5_P1",
+  "single_connected_closed_support": true,
+  "all_paint_layers_follow_same_deformation": true,
+  "synthetic_derivative": true
+}

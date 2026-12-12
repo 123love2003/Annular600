@@ -1,6 +1,6 @@
 __pycache__/
 *.pyc
+Annular700_data/
 replay_output/
-Annular600_data/
 downloads/
 *.zip

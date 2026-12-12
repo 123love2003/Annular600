@@ -1,0 +1,39 @@
+{
+  "id": "Q020_F_V2_P0",
+  "source_template": "Q020",
+  "source_primitive": "F",
+  "source_annotation_revision": 25,
+  "shape_variant": "V2",
+  "deformation": {
+    "id": "V2",
+    "name": "slender",
+    "radial": 1.16,
+    "tangent": 0.84,
+    "bulge": -0.06,
+    "taper": 0.18,
+    "bend": 0.025
+  },
+  "palette": {
+    "id": "P0",
+    "hue": 0,
+    "saturation": 0.94,
+    "value": 1.0
+  },
+  "surface": {
+    "style": "flat",
+    "seed": 1313564521
+  },
+  "mid": [
+    162.0,
+    184.5
+  ],
+  "span": [
+    314,
+    359
+  ],
+  "source_radial_extent": 191.51484260054193,
+  "path": "assets/Q020_F_V2_P0",
+  "single_connected_closed_support": true,
+  "all_paint_layers_follow_same_deformation": true,
+  "synthetic_derivative": true
+}
