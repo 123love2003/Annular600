@@ -1,3 +1,11 @@
+## Annular6000 · [v3.0.0](https://github.com/123love2003/Annular600/releases/tag/v3.0.0)
+
+[在线审查 6,000 对](https://annular6000.zjf20465.chatgpt.site/#all) · [双环对照](https://annular6000.zjf20465.chatgpt.site/#linked) · [图元](https://annular6000.zjf20465.chatgpt.site/#assets) · [标注与重放手册](annular6000/README.md) · [分卷下载](https://annular6000.zjf20465.chatgpt.site/#download) · [6 对小样](https://github.com/123love2003/Annular600/releases/download/v3.0.0/annular6000-mini.zip)
+
+The latest release includes 12,000 images with 1,026,392 peripheral instances. The [download script](annular6000/download_annular6000.py) supports parallel transfers, resumption and SHA-256 verification. Historical Annular700 materials follow below.
+
+---
+
 # Annular700 · 明显环状纹样数量与形状编辑数据集
 
 **700 对 / 1,400 张 / 1024 × 1024 · v2.0.0。** 包含外围环、独立图元、重复组合、可选花心、背景及逐实例完整 / 可见 Mask 的程序化合成数据集。
